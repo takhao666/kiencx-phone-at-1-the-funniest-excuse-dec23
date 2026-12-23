@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Phone at 1%: The Funniest Excuse — one-line entry.
 
-The whole entry is the single sentence below; main.py writes it to
-/output/entry.txt for the grader.
+The whole entry is the single sentence below; running main.py writes
+it to /output/entry.txt for the grader.
 """
 import os
 
