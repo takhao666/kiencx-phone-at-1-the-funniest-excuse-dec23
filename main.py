@@ -9,7 +9,7 @@ import os
 LINE = 'At 1%, this is my final message: tell my charger I loved it, and the group chat I saw everything.'
 
 assert 0 < len(LINE) <= 150, "keep it to one short line"
-assert len(LINE.split()) <= 20, "20 words at most"
+assert len(LINE.split()) <= 20, "the final message must stay within 20 words"
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
